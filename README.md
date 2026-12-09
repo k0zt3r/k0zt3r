@@ -1,12 +1,15 @@
 # k0zt3r
 
-**AppSec · инструменты для пентеста · локальные LLM**
+**Cybersecurity · AI Systems Engineering · Agentic Systems**
 
-Пишу инструменты для безопасности и автоматизации. Экспериментирую с локальными моделями, Linux и электроникой.
+Исследую применение искусственного интеллекта в информационной безопасности. Проектирую агентные системы, разрабатываю инструменты автоматизации и экспериментальные платформы.
 
-### Основные проекты
+Основные направления:
 
-- **[Caido Plugins](https://github.com/k0zt3r/caido-plugins)** — анализ JavaScript и управление sqlmap прямо из Caido. `TypeScript`
-- **[Telegram Persona LLM](https://github.com/k0zt3r/telegram-persona-llm)** — локальный Telegram-бот с QLoRA-дообучением на стиле переписки. `Python · Qwen · Ollama`
-- **[Wordcraft Normokontrol](https://github.com/k0zt3r/wordcraft-normokontrol)** — оформление и проверка учебных работ ИрГУПС в DOCX/PDF. `Python`
-- **[ESP32](https://github.com/k0zt3r/esp32)** — электроника, датчики, OLED, MQTT и локальная панель управления. `C++ · Python`
+- Cybersecurity & Security Engineering
+- Agentic AI & LLM Engineering
+- Systems Architecture & Automation
+- Local LLMs & Fine-tuning
+- Research Engineering & Observability
+
+Currently building intelligent security systems.
